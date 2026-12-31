@@ -26,5 +26,4 @@ I’d try a display for *The Power of Habit* by Charles Duhigg in Florida. It ra
 
 ## Report and recording
 
-- **Report link** ________
 - **Recording link** ________
